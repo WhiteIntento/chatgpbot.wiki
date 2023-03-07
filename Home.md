@@ -6,4 +6,4 @@ Once the bot has determined that the received message is from a user, it sends t
 
 Once the OpenAI model generates a response, it is sent back to the Discord server, and the bot sends the response to the user through message.reply(). The text of the response is taken from the results of the OpenAI API request, which contains the generated text.
 
-At the end of the code, the bot logs into the Discord server with client.login() and sends a message saying "ChatGPT bot is Online on Discord" to the console.
+At the end of the code, the bot logs into the Discord server with `client.login()` and sends a message saying "ChatGPT bot is Online on Discord" to the console.
